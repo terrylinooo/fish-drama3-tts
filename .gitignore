@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+fish-drama3-tts-output/
+# never commit models, builds or voice recordings
+*.gguf
+models/
+audio.cpp/
+sdk/
+.venv*/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a

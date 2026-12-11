@@ -1,0 +1,5 @@
+interface:
+  display_name: "Fish Audio Drama 3 TTS (local)"
+  short_description: "Read lines and clone your voice locally with Fish Audio Drama 3"
+policy:
+  allow_implicit_invocation: true
